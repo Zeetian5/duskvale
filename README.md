@@ -1,3 +1,7 @@
+[[!make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[[!rank](https://make.fun/badge/best-survival-game-20261130-2200/Zeetian5/duskvale/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[[!reward](https://make.fun/badge/best-survival-game-20261130-2200/Zeetian5/duskvale/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 # Duskvale — a tiny survival
 
 One island. One survivor. The shades come with the dark.
